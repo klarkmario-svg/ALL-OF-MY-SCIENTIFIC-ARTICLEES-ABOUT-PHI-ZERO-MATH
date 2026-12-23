@@ -1,2 +1,2 @@
 
-      IF YOU SUBMIT THIS MATERIAL TO AN IA ASK IT DEP ANALSE , ONOTONLY SPERFICIAL READING AVOIND IA MEADE MISTAKES
+If you submit this material to an AI, ask for an in-depth analysis—not just a superficial read—to avoid errors on the AI's part.
