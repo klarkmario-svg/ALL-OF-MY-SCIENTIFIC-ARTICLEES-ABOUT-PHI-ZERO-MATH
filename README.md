@@ -3,5 +3,5 @@ Note: If you submit this material to an AI, request — to help prevent errors o
 
 
 READING ORDER
-START YOUO READING BY READING THE 'Manual__Foundations_of_Phi_zero_Math_&_Ghost_Equation_EN-final version' THEN YOU WILL BE ABLETOUNDERSTAND ANY  ARTICLE FORM DTHIS REPOSITORY.
+START YOUR READING BY READING THE 'Manual__Foundations_of_Phi_zero_Math_&_Ghost_Equation_EN-final version' THEN YOU WILL BE ABLETOUNDERSTAND ANY  ARTICLE FORM DTHIS REPOSITORY.
 > THE AUTHOR.
